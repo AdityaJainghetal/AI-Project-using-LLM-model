@@ -5,6 +5,7 @@
 // import Loader from '../../components/Loader.jsx';
 // import { toast } from 'react-toastify';
 
+
 // export default function WatchCourse() {
 //   const { slug } = useParams();
 //   const [data, setData] = useState(null);
